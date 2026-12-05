@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Joji Kids Zone",
+    "type": "web",
+    "path": "."
+  },
+  "web": {
+    "node_version": "22",
+    "package_manager": "bun",
+    "build_command": "bun run build",
+    "output_directory": "dist"
+  }
+}
