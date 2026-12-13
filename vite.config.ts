@@ -19,6 +19,8 @@ export default defineConfig(({mode}) => {
     'sb_publishable_1OEdrMFm5H-OFQBBYelUqA_M-MYfFO9';
 
   return {
+    // Required because this site is hosted at /jojikidszone2/ on GitHub Pages.
+    base: '/jojikidszone2/',
     plugins: [react(), tailwindcss()],
     define: {
       'import.meta.env.VITE_SUPABASE_URL': JSON.stringify(supabaseUrl),
@@ -32,7 +34,7 @@ export default defineConfig(({mode}) => {
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
+      // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
